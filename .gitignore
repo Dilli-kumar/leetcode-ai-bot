@@ -1,0 +1,18 @@
+# Environments
+.env
+.venv/
+venv/
+env/
+*.pyc
+__pycache__/
+
+# Databases
+database/results.db
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
